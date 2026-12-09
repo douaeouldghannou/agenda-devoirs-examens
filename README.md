@@ -31,9 +31,9 @@ par module pour organiser leur travail.
 | EL BOUTAYBI Fatima | Developer |
 | OULD GHANNOU Douae | Developer |
 
-- **Product Owner** — à désigner pour l’ensemble du projet.
-- **Scrum Master du Sprint 1** — à désigner.
-- **Scrum Master du Sprint 2** — à compléter.
+- **Product Owner** — OULD GHANNOU Douae.
+- **Scrum Master du Sprint 1** — AGHARBI Houda.
+- **Scrum Master du Sprint 2** — EL KHOTRI Chaimae.
 
 Les quatre membres participent au développement. Le Product Owner et le
 Scrum Master seront choisis parmi les membres de l’équipe.
